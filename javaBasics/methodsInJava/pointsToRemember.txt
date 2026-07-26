@@ -1,0 +1,19 @@
+Important points to remember about methods in java:
+
+1. Static methods can be called without creating objects of the class. It does not vary for different objects of the same class. For Example: Human Population is same for every person belonging to human race, considering humans as a class and, every person as an object of human class.
+
+2. Arguments are the variables passed while calling a method, whereas Parameters are the variables mentioned in the method definition. The variable identifier for parameters and arguments can be same or different.
+
+3. In Java, arguments are passed by value, which means that a copy of the actual value is passed to  the method. Therefore, changes made to the parameter inside the method do not affect the original argument.
+
+4. Strings are immutable in Java.
+
+5. For primitive data types, the value of the variable is passed to the method.
+
+6 For non-primitive data types, like objects, the reference of the object is passed to the method. Therefore, changes made to the object inside the method will affect the original object.
+
+7. Scope of a variable means the region of the program where the variable is accessible. The scope of the variable is determined by where it is declared. A variable declared inside a method is local to that method and cannot be accessed outside of it. A variable declared as a class member (instance variable) can be accessed by all the methods of the class.
+
+8. Anything initialised outside the scope can be used inside the scope, but anything initialised inside the scope cannot be used outside the scope. Also, a variable can't be redeclared in the the same scope.
+
+

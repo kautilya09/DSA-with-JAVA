@@ -1,0 +1,8 @@
+Points to remember about arrays in java:
+1. An array is a collection of similar data type values stored in contiguous memory locations. However, in Java, arrays may not be contiguous in memory, but they are treated as such bby the Java Virtual Machine (JVM).
+
+2. Arrays are mutable in java.
+
+3. Arrays are initialised with null values. Null values can't be used to initialise primitive data types.
+
+4. In a 2D arrray,

@@ -15,7 +15,7 @@ public class floorNum {
         System.out.print("What is the target element in the array: ");
         int target=input.nextInt();
         int floor=findFloor(nums, target);
-        if(floor==-1) System.out.println("There is not floor");
+        if(floor==-1) System.out.println("There is no floor");
         else System.out.println("The floor of " + target + " is: " + nums[floor] + " from the array: " + Arrays.toString(nums));
         input.close();
     }
@@ -30,12 +30,10 @@ public class floorNum {
             if(arr[mid]<element){
                 start=mid+1;
             }
-            else if(arr[mid]>element){
+            else{
                 end=mid-1;
             }
-            else{
-                return mid;
-            }
+
         }
         return end;
     }

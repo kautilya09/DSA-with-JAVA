@@ -1,4 +1,4 @@
-// Q: Find target in mountain array and return minimum index of an target if present twice(not adjacent, but the index in the uphill side of the array)
+// Q: Find target in mountain array and return minimum index of a target if present twice(not adjacent, but the index in the uphill side of the array)
 // Approach: Firstly find the peak target index in the array and then, search for target in 1st half and then in second half using binary search
 public class leetcode1095 {
     public static void main(String[] args) {

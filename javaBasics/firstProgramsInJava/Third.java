@@ -12,7 +12,7 @@ public class Third {
         // byte c=100;
         // int d=a*b/c;
         // System.out.println(d);
-        //outpu=20
+        //output=20
 
 
         // byte b=50;

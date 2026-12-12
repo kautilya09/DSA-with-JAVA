@@ -2,12 +2,12 @@
 // Approach: As we know, the array is sorted and the largest element in the array should have been at the end index of array. Therefore, whatever might be the index of peek element, thr rotation count will be peekIndex+1
 public class numberOfRotation {
     public static void main(String[] args) {
-        int[] nums={5,6,7,0,1,2,4};
+        int[] nums={5,5,6,7,7,0,1,2,4};
         System.out.println(findPivot(nums));
     }   
 
     static int findRotations(int[] arr){
-        int pivot=findPivot(arr);
+        int pivot=findPivotWithDuplicates(arr);
         return pivot+1;
     }
     
